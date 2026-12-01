@@ -8,7 +8,7 @@ I'm an Environmental Science student (Minor in Conservation Biology) at UCLA
 - **GIS & Spatial Analysis:** ArcGIS Pro, ArcGIS Online, QGIS
 
 ### Featured Projects
-- **[California Threatened Mammal Grassland Analysis](LINK-TO-REPO)** — Spatial analysis of mammal habitat reliance using CAL FIRE WHR and IUCN data in ArcGIS Pro.
+- **[California Threatened Mammal Grassland Analysis](https://github.com/abarba3/ca-grassland-mammal-habitat)** — Spatial analysis of mammal habitat reliance using CAL FIRE WHR and IUCN data in ArcGIS Pro.
 - **[California August Temperature & Air Quality Analysis](https://github.com/abarba3/ca-temp-aqi-analysis)** — A project examining multi-year August maximum temperatures across California counties and their relationship with county-level Air Quality Index (AQI) values from 2015 to 2020.
 
 ### Connect
