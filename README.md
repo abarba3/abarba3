@@ -9,7 +9,7 @@ I'm an Environmental Science student (Minor in Conservation Biology) at UCLA
 
 ### Featured Projects
 - **[California Threatened Mammal Grassland Analysis](LINK-TO-REPO)** — Spatial analysis of mammal habitat reliance using CAL FIRE WHR and IUCN data in ArcGIS Pro.
-- **[Project 2 Title](LINK-TO-REPO)** — Short 1-line summary of your R/Python environmental data project.
+- **[California August Temperature & Air Quality Analysis](https://github.com/abarba3/ca-temp-aqi-analysis)** — A project examining multi-year August maximum temperatures across California counties and their relationship with county-level Air Quality Index (AQI) values from 2015 to 2020.
 
 ### Connect
 - **Email:** adamjosebarba@gmail.com
